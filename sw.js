@@ -1,5 +1,5 @@
 /* PTSR Digital Journal – offline service worker (no build step, no network after first load) */
-const CACHE = 'ptsr-shell-v1';
+const CACHE = 'ptsr-shell-v2';
 const PRECACHE = ['./', './index.html', './manifest.webmanifest', './assets/college-logo.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
   './fonts/NotoSerif-Regular.ttf', './fonts/NotoSerif-Bold.ttf', './fonts/NotoSansDevanagari-Regular.ttf'];
